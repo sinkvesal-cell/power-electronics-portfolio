@@ -2,6 +2,8 @@
 
 A public portfolio site for documenting self-taught power electronics design work. The site is intentionally honest about what is and is not verified; add your real project evidence as it is ready to share.
 
+The first sample is a set of PCB-editor screenshots for a self-contained test-load board in `assets/test-load/`. The board's power rating is not confirmed by these layout views; verify it from the schematic, component specifications, and test data before describing it as 15 W or 30 W.
+
 ## View the site
 
 Once GitHub Pages finishes its first deployment, the site will be available at:
