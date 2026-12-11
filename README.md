@@ -1,24 +1,24 @@
-# Power Electronics Portfolio
+# Power Electronics PCB Design
 
-A public portfolio site for documenting self-taught power electronics design work. The site is intentionally honest about what is and is not verified; add your real project evidence as it is ready to share.
+I design power-electronics PCBs and am building a portfolio through small, clearly scoped projects. I’m interested in practical jobs with agreed requirements and deliverables—not large engineering programs.
 
-The first sample is a set of PCB-editor screenshots for a self-contained test-load board in `assets/test-load/`. The board's power rating is not confirmed by these layout views; verify it from the schematic, component specifications, and test data before describing it as 15 W or 30 W.
+I’m especially looking for starter projects around **$100**, depending on scope. Send me a short description of what you need through [my GitHub profile](https://github.com/sinkvesal-cell), and we can agree on the deliverables, timeline, and price before work begins.
 
-## View the site
+## Portfolio
 
-Once GitHub Pages finishes its first deployment, the site will be available at:
+[View the portfolio site](https://sinkvesal-cell.github.io/power-electronics-portfolio/)
 
-<https://sinkvesal-cell.github.io/power-electronics-portfolio/>
+The current example is a self-contained test-load PCB layout. The images show the board layers only; they do not prove the circuit’s power rating or tested performance. I’ll add schematics, calculations, and test results as they’re ready to share.
 
-## Add a project
+## For site visitors
 
-1. Create a folder such as `projects/buck-converter/`.
-2. Add only files you own and are comfortable publishing publicly. Remove client-confidential details, private data, and anything you do not have permission to share.
-3. Include a short project write-up: purpose and requirements, design assumptions, topology and calculations, schematic/PCB images, and test setup/results. Clearly label simulations, prototypes, and measured results.
-4. Update the project card in `index.html` to link to the new write-up or files.
+A few clear screenshots and an honest explanation of what was designed and tested are more useful than unsupported claims. Simulations, prototypes, and measured results should be labeled accurately.
 
-A few clear screenshots and a concise explanation are a good start; you do not need to upload every native CAD or manufacturing file. GitHub Pages hosting for this public repository is free. A custom domain is optional and can be added later.
+## Updating this portfolio
 
-## Publishing
+1. Create a folder for the project, such as `projects/buck-converter/`.
+2. Add only files you own and have permission to publish. Remove client-confidential details and private information.
+3. Include the project purpose, requirements, assumptions, calculations, schematic/PCB images, and test setup/results as available.
+4. Update the project card in `index.html` to link to the project write-up or files.
 
-The GitHub Actions workflow in `.github/workflows/pages.yml` publishes the site whenever changes are pushed to `main`. No build tools or packages are required.
+The GitHub Actions workflow in `.github/workflows/pages.yml` publishes the site when changes are pushed to `main`. No build tools or packages are required.
